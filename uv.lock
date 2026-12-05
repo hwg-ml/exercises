@@ -469,16 +469,16 @@ wheels = [
 
 [[package]]
 name = "hwg-ml-cli"
-version = "0.1.6"
+version = "0.1.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "requests" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/24/60/3a134e961492d646bfa60fe024518de5cb0cdec9cb0aec0dd3d0ff68cba7/hwg_ml_cli-0.1.6.tar.gz", hash = "sha256:4fee993e0a21b5f6b320fa57e0fe0d6417119a04b76547176a94429d75cce56f", size = 3996, upload-time = "2026-10-05T23:32:58.773Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/e3/bb2fff61733a5a04ee057c9c6b9a41feb7e7e5f13db1431f8a2c72cbc269/hwg_ml_cli-0.1.7.tar.gz", hash = "sha256:a89dc3ab9a9ecab76ba27b0eb4cf39b27c6893190c7f5c87e46eecfe6e5cb8d0", size = 8101, upload-time = "2026-12-05T12:38:44.555Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b0/02/471615c75e9f96cca246c36a653a60280a72cd3c03dbdfeec17629b5a572/hwg_ml_cli-0.1.6-py3-none-any.whl", hash = "sha256:efe7f67aa6bdd8a913da1793b216e237bae1126bfa82903fae76d0d06a2056b4", size = 6237, upload-time = "2026-10-05T23:32:57.75Z" },
+    { url = "https://files.pythonhosted.org/packages/3f/2e/e26d8eca6ef223844d6720049fac6ab6100edad059b6f1281f238b2494c7/hwg_ml_cli-0.1.7-py3-none-any.whl", hash = "sha256:ca074c014d81f9221d4024750870d9bb35573eeacafa20211b9ffdb81fbb5068", size = 10484, upload-time = "2026-12-05T12:38:43.53Z" },
 ]
 
 [[package]]
@@ -503,7 +503,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.3.1" },
-    { name = "hwg-ml-cli", specifier = ">=0.1.6" },
+    { name = "hwg-ml-cli", specifier = ">=0.1.7" },
     { name = "imbalanced-learn", specifier = ">=0.14.0" },
     { name = "matplotlib", specifier = ">=3.10.6" },
     { name = "notebook", specifier = ">=7.4.5" },
